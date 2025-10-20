@@ -1,88 +1,99 @@
-# Medical-Inference-System
-An AI-powered medical diagnosis system built with Prolog and Python. Combines logical reasoning, rule-based inference, and a smart GUI to assist in diagnosing sinus-related conditions. Developed as part of a Knowledge Representation &amp; Reasoning project — where logic meets healthcare.
+# 🩺 AI Medical Diagnosis System
 
-#  AI Medical Diagnosis System  
+## 📖 Project Overview
+This project demonstrates **Knowledge Representation & Reasoning (KRR)** using two approaches:
 
-This project is a **hybrid expert system** designed to diagnose common nasal-related medical problems using two different knowledge-based approaches:  
-1. **Prolog + Python (PySwip)** – A logic-based expert system connected through a Python GUI.  
-2. **Rule-Based System (Python only)** – A simple and fast rule engine using conditional reasoning.  
+1. **Prolog (with PySwip)** – A logic-based expert system connected to a Python GUI.  
+2. **Rule-Based System (Python only)** – A simplified diagnosis system using if–else rules.  
 
-It aims to act like a smart assistant for doctors or patients by suggesting possible diagnoses, treatments, and prevention tips based on symptoms.
-
----
-
-## Project Overview
-This project was developed for our **Knowledge Representation & Reasoning (KRR)** course to demonstrate how AI systems can reason using facts and rules.  
-The system identifies diseases such as:
-
-- Acute Sinusitis  
-- Chronic Sinusitis  
-- Rhinitis  
-- Deviated Nasal Septum  
-- Other (general conditions)
-
-Both approaches include a **Tkinter GUI**, allowing users to easily enter patient details, select symptoms, and get instant diagnosis results.
+The system simulates a medical diagnosis assistant for common nasal-related problems:  
+- **Acute Sinusitis**  
+- **Chronic Sinusitis**  
+- **Rhinitis**  
+- **Deviated Nasal Septum**  
+- **Other (fallback)**  
 
 ---
 
-##  Folder Structure
-┣ 📄 diagnosis.pl # Prolog knowledge base (facts and rules)
-┣ 📄 app.py # Python GUI connected with Prolog
-┣ 📄 rule_based.py # Python-only rule-based system
-┣ 📄 patient_history.csv # Stores patient history automatically
-┣ 📄 requirements.txt # Dependencies
-┣ 📄 README.md # Project documentation
-
-
-
-
-
----
-
-## Features
-- Logic-based reasoning using **Prolog**
-- Rule-based reasoning using **Python**
-- Simple and clean **Tkinter GUI**
-- Auto-generated **PDF diagnosis reports**
-- Patient history stored in CSV format
-- Severity detection (mild, moderate, severe)
-- Risk level classification (low, medium, high)
-- Treatment and prevention recommendations
+## 📂 Project Structure
+```
+📁 Medical-Diagnosis-System
+ ┣ 📄 diagnosis.pl         # Knowledge base in Prolog
+ ┣ 📄 app.py               # Python Tkinter GUI connected with Prolog
+ ┣ 📄 rule_based.py        # Rule-based system (if-else) with GUI
+ ┣ 📄 patient_history.csv  # Stores patient history
+ ┣ 📄 requirements.txt     # Python dependencies
+ ┗ 📄 README.md            # Documentation
+```
 
 ---
 
-##  How It Works
-1. The user enters the **patient details** (name, age, gender).  
-2. Selects or enters **symptoms** from the interface.  
-3. The system uses **Prolog rules** to infer the most likely diagnosis.  
-4. It also provides **severity**, **risk level**, **treatment**, and **prevention** details.  
-5. Finally, the report is saved automatically as a **PDF**.
+## ⚙️ Setup Instructions
 
----
-
-##  How to Run
-
-### Step 1 – Clone the Repository
+### 1. Install Python & Virtual Environment
 ```bash
-git clone https://github.com/<your-username>/ai-medical-diagnosis-system.git
-cd ai-medical-diagnosis-system
-
-
-
-
-**Step 2 – Create and Activate a Virtual Environment**
 python3 -m venv myenv
-source myenv/bin/activate   # macOS/Linux
-myenv\Scripts\activate      # Windows
-**
-Step 3 – Install Dependencies
-pip install -r requirements.txt
+source myenv/bin/activate     # (Linux/Mac)
+myenv\Scripts\activate        # (Windows)
+```
 
-Step 4 – Run the Prolog Version
+### 2. Install Dependencies
+```bash
+pip install pyswip tk reportlab matplotlib
+```
+
+### 3. Install SWI-Prolog
+- **Mac (brew):** `brew install swi-prolog`  
+- **Ubuntu/Linux:** `sudo apt install swi-prolog`  
+- **Windows:** [Download from official site](https://www.swi-prolog.org/Download.html)  
+
+---
+
+## ▶️ How to Run
+
+### 🔹 Approach 1: Prolog + GUI
+```bash
 python3 app.py
+```
+Steps:
+1. Fill in **patient details** (Name, Age, Gender).  
+2. Select **symptoms** via checkboxes.  
+3. System gives:
+   - ✅ Diagnosis  
+   - 💊 Suggested Treatment  
+   - ⚠️ Risk Level  
+4. History is saved in **CSV** and a **PDF Report** is generated.  
+5. Analytics Tab → Shows **charts** of diagnosis distribution & risk levels.  
 
-Step 5 – Run the Rule-Based Version
-python3 rule_based.py**
+---
 
+### 🔹 Approach 2: Rule-Based System
+```bash
+python3 rule_based.py
+```
+Steps:
+1. Enter **patient name, age, and symptoms (comma separated)**.  
+2. Diagnosis is shown based on simple **if–else rules**.  
 
+---
 
+## 🌟 Features
+- 🎨 **GUI with Tkinter**  
+- 🤖 **Prolog reasoning with PySwip**  
+- 📊 **Rule-based reasoning in Python**  
+- 📝 **Patient history saved in CSV**  
+- 📄 **PDF export of medical reports**  
+- 📈 **Analytics (charts of diagnosis & risks)**  
+- ⚡ **Two reasoning approaches: Prolog & Rule-based**  
+
+---
+
+## 👥 Team
+- **Muhammad Abbas**  
+- **Saif Ur Rahman**  
+
+📌 Domain: Medical Diagnosis System  
+📌 Submitted for: *Knowledge Representation & Reasoning*  
+📌 Submitted to: **Engr. Muhammad Umer Haroon**  
+
+---
